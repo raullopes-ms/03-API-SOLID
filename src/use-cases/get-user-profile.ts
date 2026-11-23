@@ -1,0 +1,26 @@
+import type { UsersRepository } from "@/repositories/users-repository";
+import type { User } from "../../generated/prisma/client";
+import { ResourceNotFoundError } from "@/errors/ResourcecNotFoundError";
+
+interface GetUserProfileUseCaseRequest {
+  userId: string;
+}
+
+interface GetUserProfileUseCaseResponse {
+  user: User;
+}
+
+export class GetUserProfileUseCase {
+  constructor(private usersRepository: UsersRepository) {}
+  async execute({
+    userId,
+  }: GetUserProfileUseCaseRequest): Promise<GetUserProfileUseCaseResponse> {
+    const user = await this.usersRepository.findById(userId);
+    if (!user) {
+      throw new ResourceNotFoundError();
+    }
+    return {
+      user,
+    };
+  }
+}
