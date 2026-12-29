@@ -1,6 +1,6 @@
 import { InMemoryUsersRepository } from "@/repositories/in-memory/in-memory-users-repository";
 import { InvalidCredentialsError } from "@/errors/InvalidCredentialsError";
-import { compare, hash } from "bcryptjs";
+import { hash } from "bcryptjs";
 import { expect, describe, it, beforeEach } from "vitest";
 import { AuthenticateUseCase } from "../authenticate";
 

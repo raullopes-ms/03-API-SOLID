@@ -1,4 +1,4 @@
-import { ResourceNotFoundError } from "@/errors/ResourcecNotFoundError";
+import { ResourceNotFoundError } from "@/errors/ResourceNotFoundError";
 import { InMemoryUsersRepository } from "@/repositories/in-memory/in-memory-users-repository";
 import { beforeEach, describe, expect, it } from "vitest";
 import { GetUserProfileUseCase } from "../get-user-profile";

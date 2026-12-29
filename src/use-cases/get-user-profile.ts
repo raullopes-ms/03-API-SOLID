@@ -1,6 +1,6 @@
 import type { UsersRepository } from "@/repositories/users-repository";
 import type { User } from "../../generated/prisma/client";
-import { ResourceNotFoundError } from "@/errors/ResourcecNotFoundError";
+import { ResourceNotFoundError } from "@/errors/ResourceNotFoundError";
 
 interface GetUserProfileUseCaseRequest {
   userId: string;
