@@ -1,5 +1,5 @@
 import { InMemoryUsersRepository } from "@/repositories/in-memory/in-memory-users-repository";
-import { UserAlreadyExistsError } from "@/errors/UserAlreadyExsistsError";
+import { UserAlreadyExistsError } from "@/errors/UserAlreadyExistsError";
 import { compare } from "bcryptjs";
 import { expect, describe, it, beforeEach } from "vitest";
 import { RegisterUseCase } from "../register";
@@ -13,7 +13,7 @@ describe("Register Use Case", () => {
     sut = new RegisterUseCase(usersRepository); // system under test ( o objeto que você esta testando.)
   });
 
-  it("should to register", async () => {
+  it("should be able to register", async () => {
     const { user } = await sut.execute({
       name: "John Doe",
       email: "johndoe@example.com",

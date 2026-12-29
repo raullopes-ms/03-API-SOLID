@@ -1,6 +1,6 @@
 import type { User } from "../../generated/prisma/client";
 import type { UsersRepository } from "@/repositories/users-repository";
-import { UserAlreadyExistsError } from "@/errors/UserAlreadyExsistsError";
+import { UserAlreadyExistsError } from "@/errors/UserAlreadyExistsError";
 import { hash } from "bcryptjs";
 
 interface RegisterUseCaseRequest {
